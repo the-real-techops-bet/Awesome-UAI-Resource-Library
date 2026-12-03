@@ -1,5 +1,11 @@
 # Changelog
 
+## Consolidated public library
+
+- Simplified the landing page and promoted practical model roles, local AI, agent engineering and screenshot intelligence.
+- Preserved detailed resource pages and moved featured lists into a collapsible section.
+- Recalculated directory counts and retained evidence limitations.
+
 ## Practical model roles and screenshot intelligence
 
 - Identified Qwen3.5 9B as the confirmed music writer.

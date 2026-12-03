@@ -2,40 +2,52 @@
 
 ![Awesome UAI Resource Library](assets/banner.svg)
 
-![GitHub references](https://img.shields.io/badge/GitHub%20references-290-2463a5) ![Hugging Face models](https://img.shields.io/badge/Hugging%20Face%20models-37-e5a900) ![Collection](https://img.shields.io/badge/collection-curated-178574)
+![GitHub directory](https://img.shields.io/badge/GitHub%20references-290-2463a5) ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-37-e5a900) ![Ollama](https://img.shields.io/badge/Ollama%20links-13-178574)
 
-A personal collection of interesting and useful AI, open-source software, creative tools, automation, models, agents and research. Some tools are used regularly; others are saved for future exploration.
+A personal curated collection of AI models, open-source tools, agents, creative software and practical technical research — from discovery to real-world use.
 
-**Browse:** [Full GitHub index (290 references)](resources/github.md) · [Hugging Face models](resources/models.md) · [Research and documentation](resources/research.md)
+**[Browse all tools](resources/github.md) · [Browse models](resources/models.md) · [Model comparison](resources/model-roles.md) · [Hands-on projects](showcases/README.md)**
 
-## Explore the UAI ecosystem
+## Explore the library
 
-| Local AI laboratory | Agent engineering | Creative studio |
+| Area | Guides and resources |
+| --- | --- |
+| Local AI laboratory | [Inference architecture](blueprints/local-ai.md) · [Model inventory](benchmarks/local-llm-inventory.md) · [Model storage](benchmarks/model-storage.md) |
+| Agent engineering | [Goose qualification design](blueprints/goose-lab.md) · [OpenCode testing](benchmarks/agent-qualification.md) · [Operations and governance](blueprints/agent-operations.md) |
+| Knowledge and troubleshooting | [Retrieval and search](blueprints/knowledge-retrieval.md) · [Screenshot-to-Markdown](showcases/screenshot-intelligence.md) |
+| Creative studio | [Music production](blueprints/music-production.md) · [Creative model components](benchmarks/model-storage.md) |
+| Architecture and research | [Ecosystem map](blueprints/ecosystem.md) · [Hybrid CPU/GPU inference](blueprints/hybrid-inference.md) · [Research links](resources/research.md) |
+
+## Practical model roles
+
+| Model | Role | Evidence |
 | --- | --- | --- |
-| [Models and distributions](resources/models.md) | [Goose benchmark design](blueprints/goose-lab.md) | [AI music workflow](blueprints/music-production.md) |
-| [Local LLM inventory](benchmarks/local-llm-inventory.md) | [OpenCode qualification](benchmarks/agent-qualification.md) | [Creative model sizes](benchmarks/model-storage.md) |
-| [Hybrid CPU/GPU research](blueprints/hybrid-inference.md) | [Operations and governance](blueprints/agent-operations.md) | [Hands-on showcase](showcases/README.md) |
-| [Knowledge and retrieval](blueprints/knowledge-retrieval.md) | [Technology ecosystem](blueprints/ecosystem.md) | [Full GitHub index](resources/github.md) |
+| [Qwen3.5 9B Q4_K_M](https://ollama.com/library/qwen3.5:9b) | Local music writer, lyrics and creative direction | Personally used; 16K profile, 6.10 GiB |
+| [Qwen3-Coder 30B](https://ollama.com/library/qwen3-coder:30b) | Coding and agent experiments | Previous OpenCode default |
+| [BGE-M3](https://huggingface.co/BAAI/bge-m3) | Embeddings and retrieval | Embedding API tested |
+| [OCRia-nano-1](https://huggingface.co/llamaindex/OCRia-nano-1) | OCR research and screenshot text extraction | Archive acquired; deployed engine identity pending |
 
-**Evidence labels:** Hands-on = documented use; proposed = design or experiment not yet qualified; collected = resource of interest. No blanket endorsement or deployment claim.
+[Full comparison and evidence](resources/model-roles.md)
 
 ## From research to real projects
 
-| Explore | What you will find |
-| --- | --- |
-| [Technology ecosystem](blueprints/ecosystem.md) | How agents, models, tools and creative software can fit together |
-| [AI music production](blueprints/music-production.md) | A workflow informed by hands-on track and cover creation |
-| [Local AI and agents](blueprints/local-ai.md) | Reference architecture for local inference and agent integration |
-| [Model storage comparison](benchmarks/model-storage.md) | Language, OCR and creative model sizes, component bundles and storage planning |
-| [Hands-on showcase](showcases/README.md) | Personally used tools and clearly distinguished research candidates |
+```mermaid
+flowchart LR
+    A[Local models] --> B[Agent engineering]
+    A --> C[Creative studio]
+    A --> D[Knowledge and retrieval]
+    B --> E[OpenCode and Goose research]
+    C --> F[Qwen writer / Plenio / Ardour]
+    D --> G[OCR / Markdown / troubleshooting]
+```
 
-**Practical model roles:** [Music writer, OCR, coding and embeddings](resources/model-roles.md) · [Screenshot intelligence](showcases/screenshot-intelligence.md)
+- **Music:** Qwen3.5 9B through Ollama, Plenio and ComfyUI for tracks and covers, and a working native Windows Ardour build.
+- **Agents:** supervised OpenCode and llama.cpp native read-tool testing; Goose benchmark supervision remains a proposed workflow.
+- **Documents:** working screenshot-to-Markdown utility, three successful OCR tests averaging about 1.61 seconds; separate OCRia acquisition.
+- **Research:** Dograh and voice-agent workflows are collected for exploration, not personally used.
 
-**Hands-on highlights:** Local Ollama inference, supervised OpenCode/llama.cpp tool execution, BGE-M3 embeddings, ComfyUI, Plenio Music Production System and Player, Ardour.
-
-**Research only:** Dograh and voice-agent systems have not been used in a real voice workflow. Other directory entries may be interesting discoveries rather than tested tools.
-
-## Featured resources
+<details>
+<summary>Featured tools by category</summary>
 
 ### Local AI and inference
 
@@ -81,6 +93,10 @@ A personal collection of interesting and useful AI, open-source software, creati
 - **[f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers)** — Privacy opt-out request automation; review data handling before use.
 - **[FFmpeg](https://github.com/FFmpeg/FFmpeg)** — Multimedia conversion and processing.
 
-## About this collection
+</details>
 
-This is a directory of references, not a software distribution. Follow upstream documentation and license terms; availability, hardware requirements and suitability vary. The full index includes additional discoveries whose detailed annotations are still being developed. Suggestions and corrections are welcome via GitHub issues.
+## About
+
+This directory links to upstream projects, not redistributed binaries or model weights. Descriptions and storage figures are not endorsements or performance guarantees. Hands-on use, dated observations and proposed research are identified separately. Check upstream licenses, hardware compatibility and documentation before use.
+
+[Full GitHub directory](resources/github.md) · [Model library](resources/models.md) · [Changelog](CHANGELOG.md)

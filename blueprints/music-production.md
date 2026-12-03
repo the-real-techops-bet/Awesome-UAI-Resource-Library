@@ -30,7 +30,7 @@ flowchart TD
 
 ## Further exploration
 
-MiniMax Music 3, additional music-generation templates, stem separation, subtitle generation, mastering and recording/export qualification are topics for further exploration. Optional features in the diagram are not all verified. Exact model links will be added after reconciliation.
+MiniMax Music 3, additional music-generation templates, stem separation, subtitle generation, mastering and recording/export qualification are topics for further exploration. Optional features in the diagram are not all verified. See [model cards](../resources/models.md) and [component storage sizes](../benchmarks/model-storage.md) for YuE2 and MiniMax Music 3.
 
 Check the license of each model, recording, sample, cover and generated asset before distributing music or using it commercially. No audio files or private project sessions are distributed here.
 
