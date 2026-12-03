@@ -7,7 +7,7 @@ This blueprint draws on hands-on work with Plenio, ComfyUI and Ardour. Music tra
 ```mermaid
 flowchart TD
     A[Musical idea and creative direction] --> B[Plenio / ComfyUI]
-    L[Local LLM for writing assistance] --> B
+    L[Qwen3.5 9B via Ollama] --> B
     B --> C[Generate tracks or covers]
     C --> P[Preview and refine in Plenio Player]
     P --> E[Audio output]
@@ -16,6 +16,10 @@ flowchart TD
     S -. optional .-> D
     D -. further qualification .-> F[Master and export]
 ```
+
+## Confirmed music writer
+
+**Qwen3.5 9B Q4_K_M** is the personally used music writer, with a local 16K profile and recorded model size of 6.10 GiB. It assists with lyrics, song structure and creative direction; Plenio and the audio models handle music generation. See [model role comparison](../resources/model-roles.md).
 
 ## Hands-on work
 

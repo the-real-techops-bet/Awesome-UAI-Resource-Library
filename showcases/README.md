@@ -36,3 +36,7 @@ The UAI Ardour build is operational but not yet publicly released; corresponding
 - [Arke](https://github.com/Koimsurai/Arke) and [Cobalt](https://github.com/imputnet/cobalt): collected references, not personally tested showcases.
 
 Original screenshots and audio samples may be added after reviewing privacy and publication rights. No third-party artwork or private session files are included in this update.
+
+## Screenshot intelligence
+
+[OCR and Markdown processing](screenshot-intelligence.md) — operator-confirmed utility use, three recorded OCR tests and a separately acquired OCRia model.

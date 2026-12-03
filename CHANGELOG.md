@@ -1,5 +1,10 @@
 # Changelog
 
+## Practical model roles and screenshot intelligence
+
+- Identified Qwen3.5 9B as the confirmed music writer.
+- Added role comparison and screenshot-to-Markdown workflow with recorded evidence and limitations.
+
 ## Local AI laboratory and agent engineering expansion
 
 - Added dated local model inventories, storage and duplicate-file findings.

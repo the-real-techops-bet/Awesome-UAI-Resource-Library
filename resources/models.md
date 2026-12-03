@@ -4,6 +4,8 @@
 
 Models collected, used or researched. Inclusion does not establish installation, inference quality, licensing clearance or compatibility. Large models are research references, not active acquisition recommendations.
 
+[Practical model roles and comparison](model-roles.md): Qwen3.5 9B is the confirmed music writer; OCRia is a separately acquired OCR candidate.
+
 ## Language, vision and media model references
 
 - **[Inkling 2 Mini abliterated](https://huggingface.co/orcarouter/Inkling-2-Mini-abliterated-GGUF)** — GGUF model variants for local inference.

@@ -29,6 +29,8 @@ A personal collection of interesting and useful AI, open-source software, creati
 | [Model storage comparison](benchmarks/model-storage.md) | Language, OCR and creative model sizes, component bundles and storage planning |
 | [Hands-on showcase](showcases/README.md) | Personally used tools and clearly distinguished research candidates |
 
+**Practical model roles:** [Music writer, OCR, coding and embeddings](resources/model-roles.md) · [Screenshot intelligence](showcases/screenshot-intelligence.md)
+
 **Hands-on highlights:** Local Ollama inference, supervised OpenCode/llama.cpp tool execution, BGE-M3 embeddings, ComfyUI, Plenio Music Production System and Player, Ardour.
 
 **Research only:** Dograh and voice-agent systems have not been used in a real voice workflow. Other directory entries may be interesting discoveries rather than tested tools.
