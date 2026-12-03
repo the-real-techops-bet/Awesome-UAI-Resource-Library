@@ -47,3 +47,28 @@ Models collected, used or researched. Inclusion does not establish installation,
 ## Additional media assets awaiting source reconciliation
 
 MiniMax H3 video diffusion, Qwen3-VL text encoder, audio/video VAEs and turbo LoRA are recorded in our media research; exact public source and file sizes not yet reconciled. These are not counted as verified model-card links.
+
+## Local inference and agent-engineering references
+
+These source links identify model families or distributions, not necessarily the exact local quantization. See the [dated inventory and storage audit](../benchmarks/local-llm-inventory.md).
+
+- **[Qwen3.8 27B Heretic ARA](https://huggingface.co/mradermacher/Qwen3.8-27B-heretic-ara-GGUF)** — Working Q4_K_M import documented; community derivative.
+- **[Qwen3.8 27B Mythos-Class-Agentic](https://huggingface.co/medismera/Qwen3.8-27B-OBLITERATED-Mythos-Class-Agentic)** — Agentic research candidate; creator tool-use claims not independently validated.
+- **[Qwen3-Coder 30B](https://ollama.com/library/qwen3-coder:30b)** — Previously used as OpenCode default model.
+- **[Qwen3.5 27B](https://ollama.com/library/qwen3.5:27b)** — Dated registered model.
+- **[Qwen3.5 9B](https://ollama.com/library/qwen3.5:9b)** — Dated registered model; custom writer variant exercised.
+- **[Qwen3.5 4B](https://ollama.com/library/qwen3.5:4b)** — Lightweight local inference; imported Q4_K_M variant documented.
+- **[Qwen3 1.7B](https://ollama.com/library/qwen3:1.7b)** — Small model experiments.
+- **[Gemma 3 27B](https://ollama.com/library/gemma3:27b)** — Local Q5_K_M import recorded; public link is family reference.
+- **[Devstral Small 2 24B](https://huggingface.co/mistralai/Devstral-Small-2-24B-Instruct-2512)** — Local Q5_K_M import recorded; public link is upstream model family.
+- **[BGE-M3](https://huggingface.co/BAAI/bge-m3)** — Embedding model; local embedding API test passed.
+- **[Ternary Bonsai 2 27B](https://huggingface.co/prism-ml/Ternary-Bonsai-2-27B-GGUF)** — Earlier PTQ1_0 standalone file observed; distinct from 2.5.
+- **[Qwen2.5-Coder 1.5B](https://ollama.com/library/qwen2.5-coder:1.5b)** — Earlier local VM experiment; not current inventory.
+- **[Qwen2.5-Coder 7B](https://ollama.com/library/qwen2.5-coder:7b)** — Candidate pull.
+- **[Qwen3 8B](https://ollama.com/library/qwen3:8b)** — Candidate pull.
+- **[Llama 3.1 8B](https://ollama.com/library/llama3.1:8b)** — Candidate pull.
+- **[Mistral 7B](https://ollama.com/library/mistral:7b)** — Candidate pull.
+- **[Gemma 3 12B](https://ollama.com/library/gemma3:12b)** — Candidate pull.
+- **[Ministral 3 8B](https://ollama.com/library/ministral-3:8b)** — Candidate Ollama distribution.
+
+Other recorded standalone artifacts include Qwen3.8 TurboFCFusion IQ4_XS and Qwen Image 2.1 Turbo Abliterated Q5_K with a projector. Exact publisher links require reconciliation; no guessed links are supplied for those variants.

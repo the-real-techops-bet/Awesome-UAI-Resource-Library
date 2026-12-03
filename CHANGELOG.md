@@ -1,5 +1,12 @@
 # Changelog
 
+## Local AI laboratory and agent engineering expansion
+
+- Added dated local model inventories, storage and duplicate-file findings.
+- Expanded model references beyond creative production.
+- Added Goose benchmark design, OpenCode evidence, operations governance, hybrid inference and retrieval blueprints.
+- Preserved all earlier resource pages for later editorial trimming.
+
 ## Model and storage expansion
 
 - Expanded model cards across language, vision, video, music and creative workflow dependencies.

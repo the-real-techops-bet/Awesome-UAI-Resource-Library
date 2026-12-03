@@ -11,6 +11,15 @@ This page distinguishes hands-on experience from resources collected for future 
 | [ComfyUI](https://github.com/Comfy-Org/ComfyUI) | Used as the creative workflow backend for Plenio. |
 | [Ollama](https://github.com/ollama/ollama) | Local inference and a tested writing integration for music generation. |
 
+## Local AI and agent engineering
+
+- Ollama local inference and BGE-M3 embedding API exercised.
+- Supervised OpenCode/llama.cpp native read and grounded response demonstrated; later tests mixed.
+- SearXNG HTTP search exercised; model-initiated search remains unqualified.
+- Goose benchmark supervision and OpenJarvis are research designs, not fully deployed systems.
+
+See [agent qualification](../benchmarks/agent-qualification.md) and [local model inventory](../benchmarks/local-llm-inventory.md).
+
 ## Creative production
 
 A local music-production environment brings together generated tracks, cover experiments and traditional digital audio workstation editing.

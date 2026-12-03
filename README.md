@@ -2,11 +2,22 @@
 
 ![Awesome UAI Resource Library](assets/banner.svg)
 
-![GitHub references](https://img.shields.io/badge/GitHub%20references-290-2463a5) ![Hugging Face models](https://img.shields.io/badge/Hugging%20Face%20models-32-e5a900) ![Collection](https://img.shields.io/badge/collection-curated-178574)
+![GitHub references](https://img.shields.io/badge/GitHub%20references-290-2463a5) ![Hugging Face models](https://img.shields.io/badge/Hugging%20Face%20models-37-e5a900) ![Collection](https://img.shields.io/badge/collection-curated-178574)
 
 A personal collection of interesting and useful AI, open-source software, creative tools, automation, models, agents and research. Some tools are used regularly; others are saved for future exploration.
 
 **Browse:** [Full GitHub index (290 references)](resources/github.md) · [Hugging Face models](resources/models.md) · [Research and documentation](resources/research.md)
+
+## Explore the UAI ecosystem
+
+| Local AI laboratory | Agent engineering | Creative studio |
+| --- | --- | --- |
+| [Models and distributions](resources/models.md) | [Goose benchmark design](blueprints/goose-lab.md) | [AI music workflow](blueprints/music-production.md) |
+| [Local LLM inventory](benchmarks/local-llm-inventory.md) | [OpenCode qualification](benchmarks/agent-qualification.md) | [Creative model sizes](benchmarks/model-storage.md) |
+| [Hybrid CPU/GPU research](blueprints/hybrid-inference.md) | [Operations and governance](blueprints/agent-operations.md) | [Hands-on showcase](showcases/README.md) |
+| [Knowledge and retrieval](blueprints/knowledge-retrieval.md) | [Technology ecosystem](blueprints/ecosystem.md) | [Full GitHub index](resources/github.md) |
+
+**Evidence labels:** Hands-on = documented use; proposed = design or experiment not yet qualified; collected = resource of interest. No blanket endorsement or deployment claim.
 
 ## From research to real projects
 
@@ -18,7 +29,7 @@ A personal collection of interesting and useful AI, open-source software, creati
 | [Model storage comparison](benchmarks/model-storage.md) | Language, OCR and creative model sizes, component bundles and storage planning |
 | [Hands-on showcase](showcases/README.md) | Personally used tools and clearly distinguished research candidates |
 
-**Hands-on highlights:** Ardour, Plenio Music Production System and Player, ComfyUI, Ollama.
+**Hands-on highlights:** Local Ollama inference, supervised OpenCode/llama.cpp tool execution, BGE-M3 embeddings, ComfyUI, Plenio Music Production System and Player, Ardour.
 
 **Research only:** Dograh and voice-agent systems have not been used in a real voice workflow. Other directory entries may be interesting discoveries rather than tested tools.
 

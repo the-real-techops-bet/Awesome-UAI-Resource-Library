@@ -4,6 +4,8 @@
 
 Decimal GB = 1,000,000,000 bytes; GiB = 1,073,741,824 bytes. Exact byte sizes below come from a pinned upstream catalog or documented acquisition. Approximate reported sizes are labeled separately. Disk size is not required VRAM/RAM, and alternative quantizations are not additive requirements.
 
+For earlier local model inventories and duplicate-file findings, see [Local LLM laboratory](local-llm-inventory.md).
+
 ## Local language and OCR collection
 
 | Model or variant | Storage | Evidence |
