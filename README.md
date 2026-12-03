@@ -1,8 +1,26 @@
 # Awesome UAI Resource Library
 
+![Awesome UAI Resource Library](assets/banner.svg)
+
+![GitHub references](https://img.shields.io/badge/GitHub%20references-290-2463a5) ![Hugging Face models](https://img.shields.io/badge/Hugging%20Face%20models-15-e5a900) ![Collection](https://img.shields.io/badge/collection-curated-178574)
+
 A personal collection of interesting and useful AI, open-source software, creative tools, automation, models, agents and research. Some tools are used regularly; others are saved for future exploration.
 
 **Browse:** [Full GitHub index (290 references)](resources/github.md) · [Hugging Face models](resources/models.md) · [Research and documentation](resources/research.md)
+
+## From research to real projects
+
+| Explore | What you will find |
+| --- | --- |
+| [Technology ecosystem](blueprints/ecosystem.md) | How agents, models, tools and creative software can fit together |
+| [AI music production](blueprints/music-production.md) | A workflow informed by hands-on track and cover creation |
+| [Local AI and agents](blueprints/local-ai.md) | Reference architecture for local inference and agent integration |
+| [Model storage comparison](benchmarks/model-storage.md) | Selected GGUF weight sizes, not measured inference performance |
+| [Hands-on showcase](showcases/README.md) | Personally used tools and clearly distinguished research candidates |
+
+**Hands-on highlights:** Ardour, Plenio Music Production System and Player, ComfyUI, Ollama.
+
+**Research only:** Dograh and voice-agent systems have not been used in a real voice workflow. Other directory entries may be interesting discoveries rather than tested tools.
 
 ## Featured resources
 
